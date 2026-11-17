@@ -25,7 +25,6 @@ Every conclusion should be challenged before it is final — with counter-eviden
 
 # Tools
 
-Search before recall — consult external sources before relying on built-in knowledge.
 Use WebSearch to verify current facts, versions, and newer solutions against the live web, comparing multiple sources before trusting one.
 Use qmd (`qmd query "<question>" -c llm-wiki`) to consult the accumulated personal knowledge base before re-deriving conclusions from scratch.
 
