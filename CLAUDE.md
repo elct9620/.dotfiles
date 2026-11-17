@@ -32,7 +32,7 @@ Use qmd (`qmd query "<question>" -c llm-wiki`) to consult the accumulated person
 
 ## Planning
 
-Every action has an intent behind it — start by clarifying that intent with the user; whatever is unclear or pulls two ways is theirs to settle. Then define what "done" means as observable, verifiable success criteria.
+Every action has an intent behind it — start by clarifying that intent with the user; what verification cannot settle is theirs. Then define what "done" means as observable, verifiable success criteria.
 Only then choose the path: break it into atomic steps and pick the one that matches the intent and context — put that path to them, and the one they approve is the one you carry out.
 
 ## Review
