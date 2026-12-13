@@ -20,3 +20,7 @@ initial-command = /bin/zsh -l -c "$HOME/.nix-profile/bin/tmux attach -t base || 
 # Vim Clipboard Integration
 clipboard-read = allow
 clipboard-write = allow
+
+# Shift+Enter sends Alt+Enter (ESC CR) so TUI apps such as Claude Code insert a
+# newline without tmux extended-keys, which breaks Ctrl keys under the CJK IME
+keybind = shift+enter=text:\x1b\r
